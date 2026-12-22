@@ -105,9 +105,15 @@ class Checks {
             Console.WriteLine("Versions: "+versions.Length);
             var prior=Packages.Resolve(q,versions[1],false);
             Check(prior.version==versions[1],"versions");
-            var lt=Packages.Resolve(q,"",true);
-            Console.WriteLine("LT12: "+lt.url+" "+lt.bytes);
-            Check(lt.url.Contains("lt12")&&lt.hash.Length==64,"variant");
+            Package lt=null;
+            try { lt=Packages.Resolve(q,"",true); }
+            catch(System.Net.Http.HttpRequestException ex) when(ex.Message.Contains("403")||ex.Message.Contains("429")) {
+                Console.WriteLine("SKIP qBittorrent lt12 confirmation: upstream returned HTTP 403/429");
+            }
+            if(lt!=null){
+                Console.WriteLine("LT12: "+lt.url+" "+lt.bytes);
+                Check(lt.url.Contains("lt12")&&lt.hash.Length==64,"variant");
+            }
             var extra=Packages.Resolve(new AppInfo{id="Microsoft.PowerToys"},"",false);
             Check(!extra.viaWinget&&extra.external&&extra.url.StartsWith("https://github.com/"),"external package");
             Console.WriteLine("Extended WinGet "+extra.version+" "+extra.bytes);
