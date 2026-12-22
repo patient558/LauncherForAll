@@ -107,7 +107,8 @@ class Checks {
             Check(prior.version==versions[1],"versions");
             Package lt=null;
             try { lt=Packages.Resolve(q,"",true); }
-            catch(System.Net.Http.HttpRequestException ex) when(ex.Message.Contains("403")||ex.Message.Contains("429")) {
+            catch(System.Net.Http.HttpRequestException ex) {
+                if(!ex.Message.Contains("403")&&!ex.Message.Contains("429"))throw;
                 Console.WriteLine("SKIP qBittorrent lt12 confirmation: upstream returned HTTP 403/429");
             }
             if(lt!=null){
