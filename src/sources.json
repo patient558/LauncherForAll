@@ -1,0 +1,839 @@
+{
+  "standalone": {
+    "Nvidia.NvidiaApp": {
+      "version": "11.0.9.603",
+      "page": "https://www.nvidia.com/en-us/software/nvidia-app/",
+      "x64": {
+        "url": "https://us.download.nvidia.com/nvapp/client/11.0.9.603/x64/NVIDIA_app_v11.0.9.603_x64.exe",
+        "hash": "ae929f36c07a3d3ebf73cdf6de275326300a255f32ac07ce23259d8981443e31",
+        "bytes": 184787896
+      },
+      "arm64": {
+        "url": "https://us.download.nvidia.com/nvapp/client/11.0.9.603/arm64/NVIDIA_app_v11.0.9.603_arm64.exe",
+        "hash": "a51e4f74fd5053c4184f8596b06550da2202c9b03c3a93bc6baf614f6b300265",
+        "bytes": 188662352
+      }
+    },
+    "Nvidia.Broadcast": {
+      "version": "2.3.0.71988672",
+      "page": "https://www.nvidia.com/en-us/geforce/broadcasting/broadcast-app/",
+      "x64": {
+        "url": "https://international.download.nvidia.com/Windows/broadcast/2.3.0/NVIDIA_Broadcast_v2.3.0.71988672.exe",
+        "hash": "c59e4bcbdaee4b56d12447086ee761ca41244ae3e048d1d2a849abb8e106f684",
+        "bytes": 198199864
+      },
+      "arm64": {
+        "url": "https://international.download.nvidia.com/Windows/broadcast/2.3.0/NVIDIA_Broadcast_ARM64_v2.3.0.71988672.exe",
+        "hash": "d613797c774e663fb7215017b1dc0878958e9e65e066ed5adb867fc4ea0837ea",
+        "bytes": 188476016
+      }
+    },
+    "AMD.Adrenalin": {
+      "version": "26.12.1",
+      "page": "https://www.amd.com/en/support/download/drivers.html",
+      "x64": {
+        "url": "https://drivers.amd.com/drivers/installer/26.20/whql/amd-software-adrenalin-edition-26.12.1-minimalsetup-261214_web.exe",
+        "hash": "d4419ff75211d910a65b006f8369ecb5a0d02a3a7db8f800382ceefc8583af11",
+        "bytes": 48353808
+      }
+    }
+  },
+  "sources": {
+    "RazerInc.RazerInstaller.Synapse4": ["dl.razerzone.com/drivers/Synapse4/RazerSynapseInstaller.exe"],
+    "SteelSeries.GG": ["engine.steelseriescdn.com/SteelSeriesGG"],
+    "Wagnardsoft.DisplayDriverUninstaller": ["www.wagnardsoft.com/DDU/download/DDU%20v"],
+    "Elgato.StreamDeck": ["edge.elgato.com/egc/windows/sd/Stream_Deck_"],
+    "Google.Chrome": [
+      "dl.google.com/dl/chrome/"
+    ],
+    "Telegram.TelegramDesktop": [
+      "github.com/telegramdesktop/tdesktop/",
+      "telegram.org/dl/desktop/"
+    ],
+    "7zip.7zip": [
+      "github.com/ip7z/7zip/",
+      "7-zip.org/a/",
+      "www.7-zip.org/a/"
+    ],
+    "qBittorrent.qBittorrent": [
+      "sourceforge.net/projects/qbittorrent/",
+      "downloads.sourceforge.net/project/qbittorrent/"
+    ],
+    "VideoLAN.VLC": [
+      "download.videolan.org/pub/videolan/vlc/"
+    ],
+    "Microsoft.VisualStudioCode": [
+      "vscode.download.prss.microsoft.com/",
+      "az764295.vo.msecnd.net/",
+      "update.code.visualstudio.com/"
+    ],
+    "Discord.Discord": [
+      "stable.dl2.discordapp.net/",
+      "dl.discordapp.net/",
+      "discord.com/api/"
+    ],
+    "Mozilla.Firefox": [
+      "download-installer.cdn.mozilla.net/pub/firefox/",
+      "ftp.mozilla.org/pub/firefox/",
+      "archive.mozilla.org/pub/firefox/"
+    ],
+    "Valve.Steam": [
+      "cdn.akamai.steamstatic.com/client/",
+      "cdn.cloudflare.steamstatic.com/client/"
+    ],
+    "Yandex.Browser": [
+      "download.cdn.yandex.net/browser/"
+    ],
+    "RARLab.WinRAR": [
+      "www.rarlab.com/rar/"
+    ],
+    "Oracle.JavaRuntimeEnvironment": [
+      "javadl.oracle.com/webapps/"
+    ],
+    "Adobe.Acrobat.Reader.64-bit": [
+      "ardownload3.adobe.com/pub/"
+    ],
+    "Spotify.Spotify": [
+      "download.scdn.co/"
+    ],
+    "Zoom.Zoom": [
+      "zoom.us/client/"
+    ],
+    "OBSProject.OBSStudio": [
+      "github.com/obsproject/obs-studio/",
+      "cdn-fastly.obsproject.com/"
+    ],
+    "Notepad++.Notepad++": [
+      "github.com/notepad-plus-plus/notepad-plus-plus/releases/"
+    ],
+    "Microsoft.PowerToys": [
+      "github.com/microsoft/PowerToys/releases/"
+    ],
+    "EpicGames.EpicGamesLauncher": [
+      "epicgames-download1.akamaized.net/Builds/UnrealEngineLauncher/"
+    ],
+    "Yandex.Music": [
+      "music-desktop-application.s3.yandex.net/stable/"
+    ],
+    "Microsoft.Teams": [
+      "teamsinstaller.public.onecdn.static.microsoft/production-windows-x64/"
+    ],
+    "Microsoft.OneDrive": [
+      "oneclient.sfx.ms/Win/"
+    ],
+    "TheDocumentFoundation.LibreOffice": [
+      "download.documentfoundation.org/libreoffice/"
+    ],
+    "Opera.Opera": [
+      "get.geo.opera.com/pub/opera/"
+    ],
+    "Brave.Brave": [
+      "github.com/brave/brave-browser/"
+    ],
+    "BlenderFoundation.Blender": [
+      "download.blender.org/release/"
+    ],
+    "Python.Python.3.14": [
+      "www.python.org/ftp/python/"
+    ],
+    "Microsoft.Edge": [
+      "download.microsoft.com/download/"
+    ],
+    "Git.Git": [
+      "github.com/git-for-windows/git/"
+    ],
+    "Dropbox.Dropbox": [
+      "edge.dropboxstatic.com/"
+    ],
+    "Yandex.Disk": [
+      "disk.cdn.yandex.net/update/"
+    ],
+    "Obsidian.Obsidian": [
+      "github.com/obsidianmd/obsidian-releases/"
+    ],
+    "Notion.Notion": [
+      "desktop-release.notion-static.com/"
+    ],
+    "GIMP.GIMP": [
+      "download.gimp.org/gimp/"
+    ],
+    "Audacity.Audacity": [
+      "github.com/audacity/audacity/"
+    ],
+    "OpenWhisperSystems.Signal": [
+      "updates.signal.org/desktop/"
+    ],
+    "Google.GoogleDrive": [
+      "dl.google.com/release2/"
+    ],
+    "Microsoft.WindowsTerminal": [
+      "github.com/microsoft/terminal/releases/"
+    ],
+    "Figma.Figma": [
+      "desktop.figma.com/win/"
+    ],
+    "Microsoft.PowerShell": [
+      "download.microsoft.com/download/"
+    ],
+    "Microsoft.VisualStudio.2022.Community": [
+      "download.microsoft.com/download/"
+    ],
+    "Mozilla.Thunderbird": [
+      "download-installer.cdn.mozilla.net/pub/thunderbird/",
+      "archive.mozilla.org/pub/thunderbird/"
+    ],
+    "Bitwarden.Bitwarden": [
+      "github.com/bitwarden/clients/"
+    ],
+    "WinSCP.WinSCP": [
+      "sourceforge.net/projects/winscp/"
+    ],
+    "PuTTY.PuTTY": [
+      "the.earth.li/~sgtatham/"
+    ],
+    "Oracle.VirtualBox": [
+      "download.virtualbox.org/virtualbox/"
+    ],
+    "Docker.DockerDesktop": [
+      "desktop.docker.com/win/"
+    ],
+    "OpenJS.NodeJS.LTS": [
+      "nodejs.org/dist/"
+    ],
+    "GitHub.GitHubDesktop": [
+      "desktop.githubusercontent.com/releases/"
+    ],
+    "Oracle.JDK.21": [
+      "download.oracle.com/java/"
+    ],
+    "JetBrains.IntelliJIDEA": [
+      "download.jetbrains.com/idea/"
+    ],
+    "JetBrains.PyCharm": [
+      "download.jetbrains.com/python/"
+    ],
+    "KDE.Krita": [
+      "download.kde.org/stable/"
+    ],
+    "Inkscape.Inkscape": [
+      "media.inkscape.org/dl/"
+    ],
+    "ShareX.ShareX": [
+      "github.com/ShareX/ShareX/releases/"
+    ],
+    "voidtools.Everything": [
+      "www.voidtools.com/"
+    ],
+    "SumatraPDF.SumatraPDF": [
+      "www.sumatrapdfreader.org/dl/"
+    ],
+    "Foxit.FoxitReader": [
+      "cdn01.foxitsoftware.com/product/"
+    ],
+    "AIMP.AIMP": [
+      "aimp.ru/files/"
+    ],
+    "Daum.PotPlayer": [
+      "t1.daumcdn.net/potplayer/"
+    ],
+    "HandBrake.HandBrake": [
+      "github.com/HandBrake/HandBrake/"
+    ],
+    "KeePassXCTeam.KeePassXC": [
+      "github.com/keepassxreboot/keepassxc/"
+    ],
+    "Vivaldi.Vivaldi": [
+      "downloads.vivaldi.com/stable/"
+    ],
+    "XBMCFoundation.Kodi": [
+      "mirrors.kodi.tv/releases/"
+    ],
+    "WinDirStat.WinDirStat": [
+      "github.com/windirstat/windirstat/"
+    ],
+    "RevoUninstaller.RevoUninstaller": [
+      "revouninstaller.b-cdn.net/ruf275/"
+    ],
+    "TechPowerUp.GPU-Z": [
+      "us1-dl.techpowerup.com/files/"
+    ],
+    "CPUID.CPU-Z": [
+      "download.cpuid.com/cpu-z/"
+    ],
+    "GOG.Galaxy": [
+      "content-system.gog.com/open_link/"
+    ],
+    "Blizzard.BattleNet": [
+      "downloader.battle.net/download/"
+    ],
+    "ElectronicArts.EADesktop": [
+      "origin-a.akamaihd.net/EA-Desktop-Client-Download/"
+    ],
+    "Ubisoft.Connect": [
+      "static3.cdn.ubi.com/orbit/"
+    ],
+    "RiotGames.Valorant.EU": [
+      "valorant.secure.dyn.riotcdn.net/channels/"
+    ],
+    "RiotGames.LeagueOfLegends.RU": [
+      "lol.secure.dyn.riotcdn.net/channels/"
+    ],
+    "Nvidia.GeForceNow": [
+      "ota-downloads.nvidia.com/ota/"
+    ],
+    "Wargaming.GameCenter": [
+      "wds.wargaming.net/wgc/"
+    ],
+    "Mojang.MinecraftLauncher": [
+      "launcher.mojang.com/download/"
+    ],
+    "Yandex.Messenger": [
+      "chat-app.s3.yandex.net/chats/"
+    ],
+    "JetBrains.Toolbox": [
+      "download.jetbrains.com/toolbox/"
+    ],
+    "Google.AndroidStudio": [
+      "edgedl.me.gvt1.com/android/"
+    ],
+    "Oracle.JDK.25": [
+      "download.oracle.com/java/"
+    ],
+    "Postman.Postman": [
+      "dl.pstmn.io/download/"
+    ],
+    "SublimeHQ.SublimeText.4": [
+      "download.sublimetext.com/"
+    ],
+    "Microsoft.DotNet.SDK.10": [
+      "download.microsoft.com/download/"
+    ],
+    "DBeaver.DBeaver.Community": [
+      "github.com/dbeaver/dbeaver/releases/"
+    ],
+    "Apple.iTunes": [
+      "secure-appldnld.apple.com/itunes12/"
+    ],
+    "Apple.iCloud": [
+      "updates.cdn-apple.com/2020/"
+    ],
+    "Microsoft.Office": [
+      "officecdn.microsoft.com/pr/wsus/setup.exe"
+    ],
+    "ONLYOFFICE.DesktopEditors": [
+      "github.com/ONLYOFFICE/DesktopEditors/releases/"
+    ],
+    "Doist.Todoist": [
+      "electron-dl.todoist.net/windows/"
+    ],
+    "SlackTechnologies.Slack": [
+      "downloads.slack-edge.com/desktop-releases/"
+    ],
+    "Proton.ProtonVPN": [
+      "vpn.protondownload.com/download/"
+    ],
+    "WireGuard.WireGuard": [
+      "download.wireguard.com/windows-client/"
+    ],
+    "OpenVPNTechnologies.OpenVPN": [
+      "swupdate.openvpn.org/community/"
+    ],
+    "NordSecurity.NordVPN": [
+      "downloads.nordcdn.com/apps/"
+    ],
+    "Tailscale.Tailscale": [
+      "pkgs.tailscale.com/stable/"
+    ],
+    "Malwarebytes.Malwarebytes": [
+      "data-cdn.mbamupdates.com/web/"
+    ],
+    "Bitdefender.Bitdefender": [
+      "download.bitdefender.com/windows/"
+    ],
+    "CPUID.HWMonitor": [
+      "download.cpuid.com/hwmonitor/"
+    ],
+    "FinalWire.AIDA64.Extreme": [
+      "download.aida64.com/"
+    ],
+    "CrystalDewWorld.CrystalDiskInfo": [
+      "sourceforge.net/projects/crystaldiskinfo/"
+    ],
+    "CrystalDewWorld.CrystalDiskMark": [
+      "sourceforge.net/projects/crystaldiskmark/"
+    ],
+    "Piriform.CCleaner": [
+      "bits.avcdn.net/productfamily_CCLEANER7/"
+    ],
+    "JAMSoftware.TreeSize.Free": [
+      "downloads.jam-software.de/treesize_free/"
+    ],
+    "AntibodySoftware.WizTree": [
+      "diskanalyzer.com/files/"
+    ],
+    "Bandisoft.Bandizip": [
+      "bandisoft.app/bandizip/"
+    ],
+    "BandicamCompany.Bandicam": [
+      "dl.bandicam.com/"
+    ],
+    "Greenshot.Greenshot": [
+      "github.com/greenshot/greenshot/releases/"
+    ],
+    "XnSoft.XnViewMP": [
+      "download.xnview.com/old_versions/"
+    ],
+    "FastStone.Viewer": [
+      "www.faststonesoft.net/DN/"
+    ],
+    "Canva.Canva": [
+      "desktop-release.canva.com/"
+    ],
+    "CodecGuide.K-LiteCodecPack.Standard": [
+      "files2.codecguide.com/"
+    ],
+    "clsid2.mpc-hc": [
+      "github.com/clsid2/mpc-hc/releases/"
+    ],
+    "PeterPawlowski.foobar2000": [
+      "www.foobar2000.org/files/"
+    ],
+    "KDE.Kdenlive": [
+      "download.kde.org/stable/"
+    ],
+    "WinMerge.WinMerge": [
+      "github.com/WinMerge/winmerge/releases/"
+    ],
+    "File-New-Project.EarTrumpet": [
+      "install.eartrumpet.app/master/"
+    ],
+    "GitHub.cli": [
+      "github.com/cli/cli/releases/"
+    ],
+    "JetBrains.WebStorm": [
+      "download.jetbrains.com/webstorm/"
+    ],
+    "JetBrains.Rider": [
+      "download.jetbrains.com/rider/"
+    ],
+    "Neovim.Neovim": [
+      "github.com/neovim/neovim/releases/"
+    ],
+    "vim.vim": [
+      "github.com/vim/vim-win32-installer/releases/"
+    ],
+    "GoLang.Go": [
+      "go.dev/dl/"
+    ],
+    "Rustlang.Rustup": [
+      "static.rust-lang.org/rustup/"
+    ],
+    "Intel.IntelDriverAndSupportAssistant": [
+      "dsadata.intel.com/"
+    ],
+    "Logitech.GHUB": [
+      "download01.logi.com/web/"
+    ],
+    "Corsair.iCUE.5": [
+      "www3.corsair.com/software/"
+    ],
+    "Parsec.Parsec": [
+      "builds.parsec.app/package/"
+    ],
+    "MoonlightGameStreamingProject.Moonlight": [
+      "github.com/moonlight-stream/moonlight-qt/releases/"
+    ],
+    "MullvadVPN.MullvadVPN": [
+      "github.com/mullvad/mullvadvpn-app/releases/"
+    ],
+    "Cloudflare.Warp": [
+      "downloads.cloudflareclient.com/v1/"
+    ],
+    "OpenVPNTechnologies.OpenVPNConnect": [
+      "packages.openvpn.net/connect/"
+    ],
+    "Microsoft.DotNet.DesktopRuntime.8": [
+      "download.microsoft.com/download/"
+    ],
+    "Microsoft.VCRedist.2015+.x64": [
+      "download.visualstudio.microsoft.com/download/"
+    ],
+    "Microsoft.VCRedist.2015+.x86": [
+      "download.visualstudio.microsoft.com/download/"
+    ],
+    "EclipseAdoptium.Temurin.21.JDK": [
+      "github.com/adoptium/temurin21-binaries/releases/"
+    ],
+    "Microsoft.OpenJDK.21": [
+      "aka.ms/download-jdk/"
+    ],
+    "Oracle.MySQLWorkbench": [
+      "cdn.mysql.com/Downloads/"
+    ],
+    "PostgreSQL.PostgreSQL.17": [
+      "get.enterprisedb.com/postgresql/"
+    ],
+    "Microsoft.SQLServerManagementStudio": [
+      "download.microsoft.com/download/"
+    ],
+    "Microsoft.AzureCLI": [
+      "azcliprod.blob.core.windows.net/msi/"
+    ],
+    "Amazon.AWSCLI": [
+      "awscli.amazonaws.com/"
+    ],
+    "OpenJS.NodeJS": [
+      "nodejs.org/dist/"
+    ],
+    "Yarn.Yarn": [
+      "github.com/yarnpkg/yarn/releases/"
+    ],
+    "JetBrains.DataGrip": [
+      "download.jetbrains.com/datagrip/"
+    ],
+    "JetBrains.CLion": [
+      "download.jetbrains.com/cpp/"
+    ],
+    "JetBrains.GoLand": [
+      "download.jetbrains.com/go/"
+    ],
+    "Microsoft.VisualStudioCode.Insiders": [
+      "vscode.download.prss.microsoft.com/dbazure/"
+    ],
+    "Microsoft.VisualStudio.2022.BuildTools": [
+      "download.microsoft.com/download/"
+    ],
+    "Insecure.Nmap": [
+      "nmap.org/dist/"
+    ],
+    "WiresharkFoundation.Wireshark": [
+      "2.na.dl.wireshark.org/win64/"
+    ],
+    "TortoiseGit.TortoiseGit": [
+      "download.tortoisegit.org/tgit/"
+    ],
+    "TortoiseSVN.TortoiseSVN": [
+      "sourceforge.net/projects/tortoisesvn/"
+    ],
+    "Atlassian.Sourcetree": [
+      "product-downloads.atlassian.com/software/"
+    ],
+    "Unity.UnityHub": [
+      "public-cdn.cloud.unity3d.com/hub/"
+    ],
+    "Balena.Etcher": [
+      "github.com/balena-io/etcher/releases/"
+    ],
+    "AutoHotkey.AutoHotkey": [
+      "github.com/AutoHotkey/AutoHotkey/releases/"
+    ],
+    "BleachBit.BleachBit": [
+      "download.bleachbit.org/"
+    ],
+    "CodeSector.TeraCopy": [
+      "codesector.com/files/"
+    ],
+    "KDE.Okular": [
+      "cdn.kde.org/ci-builds/"
+    ],
+    "KDE.KDEConnect": [
+      "download.kde.org/stable/"
+    ],
+    "Logitech.OptionsPlus": [
+      "download01.logi.com/web/"
+    ],
+    "Nvidia.CUDA": [
+      "developer.download.nvidia.com/compute/"
+    ],
+    "Apache.OpenOffice": [
+      "downloads.apache.org/openoffice/"
+    ],
+    "EclipseAdoptium.Temurin.17.JDK": [
+      "github.com/adoptium/temurin17-binaries/releases/"
+    ]
+  },
+  "pages": {
+    "www.razer.com/synapse-4": "RazerInc.RazerInstaller.Synapse4",
+    "steelseries.com/gg": "SteelSeries.GG",
+    "www.nvidia.com/ru-ru/software/nvidia-app/": "Nvidia.NvidiaApp",
+    "www.nvidia.com/ru-ru/geforce/broadcasting/broadcast-app/": "Nvidia.Broadcast",
+    "www.amd.com/ru/support/download/drivers.html": "AMD.Adrenalin",
+    "www.google.com/chrome/": "Google.Chrome",
+    "desktop.telegram.org/": "Telegram.TelegramDesktop",
+    "7-zip.org/download.html": "7zip.7zip",
+    "www.qbittorrent.org/": "qBittorrent.qBittorrent",
+    "www.videolan.org/vlc/": "VideoLAN.VLC",
+    "code.visualstudio.com/": "Microsoft.VisualStudioCode",
+    "discord.com/download": "Discord.Discord",
+    "www.mozilla.org/firefox/": "Mozilla.Firefox",
+    "store.steampowered.com/about/": "Valve.Steam",
+    "browser.yandex.com/": "Yandex.Browser",
+    "www.win-rar.com/": "RARLab.WinRAR",
+    "www.spotify.com/download/windows/": "Spotify.Spotify",
+    "zoom.us/": "Zoom.Zoom",
+    "obsproject.com/": "OBSProject.OBSStudio",
+    "notepad-plus-plus.org/": "Notepad++.Notepad++",
+    "epicgames.com/download": "EpicGames.EpicGamesLauncher",
+    "music.yandex.com/": "Yandex.Music",
+    "www.microsoft.com/microsoft-teams/group-chat-software": "Microsoft.Teams",
+    "www.microsoft.com/microsoft-365/onedrive/download": "Microsoft.OneDrive",
+    "www.libreoffice.org/": "TheDocumentFoundation.LibreOffice",
+    "www.opera.com/browsers/opera": "Opera.Opera",
+    "brave.com/download": "Brave.Brave",
+    "www.python.org/": "Python.Python.3.14",
+    "www.microsoft.com/en-us/edge": "Microsoft.Edge",
+    "gitforwindows.org/": "Git.Git",
+    "www.dropbox.com/": "Dropbox.Dropbox",
+    "360.yandex.com/disk/download/": "Yandex.Disk",
+    "obsidian.md/": "Obsidian.Obsidian",
+    "www.gimp.org/downloads/": "GIMP.GIMP",
+    "www.audacityteam.org/": "Audacity.Audacity",
+    "www.signal.org/": "OpenWhisperSystems.Signal",
+    "workspace.google.com/products/drive/": "Google.GoogleDrive",
+    "docs.microsoft.com/windows/terminal": "Microsoft.WindowsTerminal",
+    "www.figma.com/downloads/": "Figma.Figma",
+    "microsoft.com/PowerShell": "Microsoft.PowerShell",
+    "visualstudio.microsoft.com/": "Microsoft.VisualStudio.2022.Community",
+    "www.thunderbird.net/": "Mozilla.Thunderbird",
+    "bitwarden.com/": "Bitwarden.Bitwarden",
+    "winscp.net/": "WinSCP.WinSCP",
+    "www.chiark.greenend.org.uk/~sgtatham/putty/": "PuTTY.PuTTY",
+    "www.virtualbox.org/": "Oracle.VirtualBox",
+    "www.docker.com/products/docker-desktop": "Docker.DockerDesktop",
+    "nodejs.org/": "OpenJS.NodeJS.LTS",
+    "www.oracle.com/java/": "Oracle.JDK.21",
+    "www.jetbrains.com/idea/": "JetBrains.IntelliJIDEA",
+    "www.jetbrains.com/pycharm/": "JetBrains.PyCharm",
+    "krita.org/": "KDE.Krita",
+    "inkscape.org/release/": "Inkscape.Inkscape",
+    "getsharex.com/": "ShareX.ShareX",
+    "www.voidtools.com/": "voidtools.Everything",
+    "www.foxitsoftware.com/pdf-reader/": "Foxit.FoxitReader",
+    "www.aimp.ru/": "AIMP.AIMP",
+    "potplayer.tv/": "Daum.PotPlayer",
+    "handbrake.fr/": "HandBrake.HandBrake",
+    "keepassxc.org/": "KeePassXCTeam.KeePassXC",
+    "vivaldi.com/desktop/": "Vivaldi.Vivaldi",
+    "kodi.tv/download/windows/": "XBMCFoundation.Kodi",
+    "www.revouninstaller.com/products/revo-uninstaller-free/": "RevoUninstaller.RevoUninstaller",
+    "www.techpowerup.com/gpuz/": "TechPowerUp.GPU-Z",
+    "www.cpuid.com/softwares/cpu-z.html": "CPUID.CPU-Z",
+    "www.gog.com/galaxy": "GOG.Galaxy",
+    "download.battle.net/en-us/desktop": "Blizzard.BattleNet",
+    "www.ea.com/ea-app": "ElectronicArts.EADesktop",
+    "ubisoftconnect.com/": "Ubisoft.Connect",
+    "playvalorant.com/": "RiotGames.Valorant.EU",
+    "www.leagueoflegends.com/": "RiotGames.LeagueOfLegends.RU",
+    "www.nvidia.com/en-us/geforce-now": "Nvidia.GeForceNow",
+    "wargaming.net/wgc": "Wargaming.GameCenter",
+    "yandex.com/chat": "Yandex.Messenger",
+    "www.jetbrains.com/toolbox-app/": "JetBrains.Toolbox",
+    "developer.android.com/studio": "Google.AndroidStudio",
+    "www.postman.com/downloads/": "Postman.Postman",
+    "www.sublimetext.com/": "SublimeHQ.SublimeText.4",
+    "dotnet.microsoft.com/": "Microsoft.DotNet.SDK.10",
+    "dbeaver.io/download/": "DBeaver.DBeaver.Community",
+    "www.apple.com/itunes/": "Apple.iTunes",
+    "support.apple.com/103232": "Apple.iCloud",
+    "www.office.com/": "Microsoft.Office",
+    "office.com/": "Microsoft.Office",
+    "m365.cloud.microsoft/apps": "Microsoft.Office",
+    "www.onlyoffice.com/en/desktop.aspx": "ONLYOFFICE.DesktopEditors",
+    "todoist.com/": "Doist.Todoist",
+    "slack.com/": "SlackTechnologies.Slack",
+    "protonvpn.com/": "Proton.ProtonVPN",
+    "www.wireguard.com/install/": "WireGuard.WireGuard",
+    "openvpn.net/community/": "OpenVPNTechnologies.OpenVPN",
+    "tailscale.com/download": "Tailscale.Tailscale",
+    "www.malwarebytes.com/mwb-download": "Malwarebytes.Malwarebytes",
+    "www.bitdefender.com/solutions/free.html": "Bitdefender.Bitdefender",
+    "www.cpuid.com/softwares/hwmonitor.html": "CPUID.HWMonitor",
+    "www.aida64.com/products/aida64-extreme": "FinalWire.AIDA64.Extreme",
+    "crystalmark.info/en/software/crystaldiskinfo/": "CrystalDewWorld.CrystalDiskInfo",
+    "crystalmark.info/en/software/crystaldiskmark/": "CrystalDewWorld.CrystalDiskMark",
+    "www.ccleaner.com/ccleaner": "Piriform.CCleaner",
+    "www.jam-software.com/treesize_free": "JAMSoftware.TreeSize.Free",
+    "diskanalyzer.com/": "AntibodySoftware.WizTree",
+    "www.bandisoft.com/bandizip/": "Bandisoft.Bandizip",
+    "www.bandicam.com/": "BandicamCompany.Bandicam",
+    "getgreenshot.org/": "Greenshot.Greenshot",
+    "www.xnview.com/en/xnviewmp/": "XnSoft.XnViewMP",
+    "www.faststone.org/FSViewerDetail.htm": "FastStone.Viewer",
+    "codecguide.com/download_k-lite_codec_pack_standard.htm": "CodecGuide.K-LiteCodecPack.Standard",
+    "www.foobar2000.org/": "PeterPawlowski.foobar2000",
+    "kdenlive.org/": "KDE.Kdenlive",
+    "winmerge.org/": "WinMerge.WinMerge",
+    "eartrumpet.app/": "File-New-Project.EarTrumpet",
+    "www.jetbrains.com/webstorm/": "JetBrains.WebStorm",
+    "www.jetbrains.com/rider/": "JetBrains.Rider",
+    "neovim.io/": "Neovim.Neovim",
+    "www.vim.org/": "vim.vim",
+    "go.dev/dl/": "GoLang.Go",
+    "rust-lang.github.io/rustup/": "Rustlang.Rustup",
+    "support.logi.com/hc/en-us/articles/360025298133": "Logitech.GHUB",
+    "parsec.app/": "Parsec.Parsec",
+    "moonlight-stream.org/": "MoonlightGameStreamingProject.Moonlight",
+    "mullvad.net/": "MullvadVPN.MullvadVPN",
+    "one.one.one.one/": "Cloudflare.Warp",
+    "openvpn.net/client/": "OpenVPNTechnologies.OpenVPNConnect",
+    "learn.microsoft.com/cpp/windows/latest-supported-vc-redist": "Microsoft.VCRedist.2015+.x64",
+    "adoptium.net/": "EclipseAdoptium.Temurin.21.JDK",
+    "www.microsoft.com/openjdk": "Microsoft.OpenJDK.21",
+    "www.postgresql.org/download/windows/": "PostgreSQL.PostgreSQL.17",
+    "learn.microsoft.com/en-US/sql/ssms/download-sql-server-management-studio-ssms": "Microsoft.SQLServerManagementStudio",
+    "docs.microsoft.com/en-us/cli/azure/": "Microsoft.AzureCLI",
+    "aws.amazon.com/cli/": "Amazon.AWSCLI",
+    "yarnpkg.com/": "Yarn.Yarn",
+    "www.jetbrains.com/datagrip/": "JetBrains.DataGrip",
+    "www.jetbrains.com/clion/": "JetBrains.CLion",
+    "www.jetbrains.com/go/": "JetBrains.GoLand",
+    "nmap.org/": "Insecure.Nmap",
+    "www.wireshark.org/": "WiresharkFoundation.Wireshark",
+    "tortoisegit.org/": "TortoiseGit.TortoiseGit",
+    "tortoisesvn.net/downloads.html": "TortoiseSVN.TortoiseSVN",
+    "www.sourcetreeapp.com/": "Atlassian.Sourcetree",
+    "unity.com/unity-hub": "Unity.UnityHub",
+    "etcher.balena.io/": "Balena.Etcher",
+    "www.bleachbit.org/": "BleachBit.BleachBit",
+    "codesector.com/teracopy": "CodeSector.TeraCopy",
+    "okular.kde.org/": "KDE.Okular",
+    "kdeconnect.kde.org/": "KDE.KDEConnect",
+    "www.logitech.com/software/logi-options-plus": "Logitech.OptionsPlus",
+    "developer.nvidia.com/cuda-toolkit": "Nvidia.CUDA",
+    "www.openoffice.org/": "Apache.OpenOffice",
+    "browser.yandex.ru/": "Yandex.Browser",
+    "music.yandex.ru/": "Yandex.Music",
+    "disk.yandex.ru/": "Yandex.Disk",
+    "360.yandex.ru/disk/": "Yandex.Disk",
+    "disk.yandex.com/": "Yandex.Disk",
+    "yandex.ru/chat/": "Yandex.Messenger",
+    "yandex.ru/chat": "Yandex.Messenger",
+    "java.com/": "Oracle.JavaRuntimeEnvironment",
+    "www.java.com/": "Oracle.JavaRuntimeEnvironment",
+    "www.oracle.com/java/technologies/downloads/": "Oracle.JDK.25",
+    "www.7-zip.org/": "7zip.7zip",
+    "7-zip.org/": "7zip.7zip",
+    "www.videolan.org/": "VideoLAN.VLC",
+    "www.firefox.com/": "Mozilla.Firefox",
+    "www.mozilla.org/ru/firefox/": "Mozilla.Firefox",
+    "www.mozilla.org/en-US/firefox/": "Mozilla.Firefox",
+    "telegram.org/dl/desktop/": "Telegram.TelegramDesktop",
+    "telegram.org/desktop/": "Telegram.TelegramDesktop",
+    "www.google.ru/chrome/": "Google.Chrome",
+    "www.google.com/intl/ru/chrome/": "Google.Chrome",
+    "google.com/chrome/": "Google.Chrome",
+    "www.gimp.org/": "GIMP.GIMP",
+    "www.rarlab.com/": "RARLab.WinRAR",
+    "www.blender.org/": "BlenderFoundation.Blender",
+    "learn.microsoft.com/windows/powertoys/": "Microsoft.PowerToys",
+    "www.notion.com/desktop": "Notion.Notion",
+    "www.notion.so/desktop": "Notion.Notion",
+    "store.steampowered.com/": "Valve.Steam",
+    "get.adobe.com/reader/": "Adobe.Acrobat.Reader.64-bit",
+    "discord.com/": "Discord.Discord",
+    "www.postman.com/": "Postman.Postman",
+    "zoom.us/download": "Zoom.Zoom",
+    "zoom.com/download": "Zoom.Zoom"
+  },
+  "families": {
+    "Oracle.JDK.": [
+      "download.oracle.com/java/",
+      "download.oracle.com/otn/java/",
+      "download.oracle.com/otn-pub/java/"
+    ],
+    "Microsoft.": [
+      "download.microsoft.com/",
+      "download.visualstudio.microsoft.com/",
+      "builds.dotnet.microsoft.com/",
+      "vscode.download.prss.microsoft.com/",
+      "packages.microsoft.com/",
+      "download.sysinternals.com/",
+      "aka.ms/download-jdk/",
+      "dotnetcli.azureedge.net/",
+      "msedge.sf.dl.delivery.mp.microsoft.com/",
+      "aka.ms/vs/"
+    ],
+    "JetBrains.": [
+      "download.jetbrains.com/"
+    ],
+    "Python.Python.": [
+      "www.python.org/ftp/python/"
+    ],
+    "Mozilla.": [
+      "download-installer.cdn.mozilla.net/pub/",
+      "archive.mozilla.org/pub/",
+      "ftp.mozilla.org/pub/",
+      "download.mozilla.org/"
+    ],
+    "Google.": [
+      "dl.google.com/",
+      "dl.google.com.edgesuite.net/",
+      "edgedl.me.gvt1.com/android/"
+    ],
+    "KDE.": [
+      "download.kde.org/",
+      "cdn.kde.org/"
+    ],
+    "PostgreSQL.PostgreSQL.": [
+      "get.enterprisedb.com/postgresql/"
+    ],
+    "Nvidia.": [
+      "developer.download.nvidia.com/",
+      "us.download.nvidia.com/",
+      "international.download.nvidia.com/"
+    ],
+    "Adobe.": [
+      "ardownload3.adobe.com/",
+      "ardownload2.adobe.com/",
+      "ardownload.adobe.com/",
+      "trials3.adobe.com/"
+    ],
+    "Azul.Zulu.": [
+      "cdn.azul.com/zulu/"
+    ],
+    "BellSoft.Liberica": [
+      "download.bell-sw.com/java/"
+    ],
+    "Amazon.Corretto.": [
+      "corretto.aws/"
+    ],
+    "RiotGames.": [
+      "valorant.secure.dyn.riotcdn.net/",
+      "lol.secure.dyn.riotcdn.net/"
+    ],
+    "OpenJS.NodeJS": [
+      "nodejs.org/dist/"
+    ],
+    "EclipseAdoptium.Temurin.": [
+      "api.adoptium.net/"
+    ],
+    "VideoLAN.": [
+      "download.videolan.org/pub/videolan/"
+    ],
+    "Opera.": [
+      "get.geo.opera.com/pub/"
+    ],
+    "Gyan.FFmpeg": [
+      "www.gyan.dev/ffmpeg/"
+    ],
+    "GitHub.": [
+      "desktop.githubusercontent.com/releases/"
+    ],
+    "Apple.": [
+      "updates.cdn-apple.com/",
+      "secure-appldnld.apple.com/"
+    ],
+    "Canonical.": [
+      "releases.ubuntu.com/",
+      "cloud-images.ubuntu.com/"
+    ],
+    "MariaDB.": [
+      "dlm.mariadb.com/",
+      "downloads.mariadb.org/"
+    ],
+    "Logitech.": [
+      "download01.logi.com/",
+      "download01.logitech.com/"
+    ]
+  }
+}

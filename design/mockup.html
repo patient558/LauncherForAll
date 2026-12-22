@@ -1,0 +1,21 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><title>LauncherForAll</title>
+<link rel="stylesheet" href="../assets/style.css">
+<style>*{transition:none!important}</style><body><aside><div class="brand"><img src="../assets/logo.svg">LauncherForAll</div><nav></nav><button class="nav" id="settings"></button><div class="pc"></div></aside>
+<main><header><label class="search"><input type="search" placeholder="Поиск приложений и утилит"><kbd>Ctrl K</kbd></label><button class="control" id="filters"></button><button class="control square" id="theme"></button></header>
+<section><div class="hero"><h1>Быстрый старт</h1><p>Базовый набор программ после установки Windows</p><button>Выбрать программы</button></div><div class="toolbar"><h2>Все приложения</h2><button class="sort">По популярности</button><div class="modes"></div></div><div class="grid"></div></section></main>
+<script src="../assets/ui.js"></script><script>
+const $=s=>document.querySelector(s);
+document.documentElement.classList.toggle('dark',location.search.includes('dark'))
+$('nav').innerHTML=['layout-grid Каталог','star Избранное','download Загрузки','globe Браузеры','message-circle Общение','play Мультимедиа','wrench Утилиты','briefcase-business Работа','code-xml Разработка','gamepad-2 Игры','shield-check Безопасность'].map((s,i)=>{const [key,label]=s.split(' ');return (i===3?'<small>Категории</small>':'')+'<button class="'+(!i?'active':'')+'">'+icon(key)+label+(i===1?'<span>2</span>':'')+'</button>'}).join('')
+$('#settings').innerHTML=icon('settings')+'Настройки'
+$('.pc').innerHTML=icon('monitor',22)+'<div><strong>Windows 11 Pro</strong><small>64-разрядная • x64</small></div>'
+$('.search').insertAdjacentHTML('afterbegin',icon('search'))
+$('#filters').innerHTML=icon('sliders-horizontal',17)+'Фильтры'
+$('#theme').innerHTML=icon(location.search?'sun':'moon')
+$('.hero button').innerHTML+=icon('arrow-right',16)
+$('.sort').innerHTML+=icon('chevron-down',16)
+$('.modes').innerHTML='<button class="active">'+icon('layout-grid',16)+'</button><button>'+icon('list',18)+'</button>'
+$('.grid').innerHTML=['google-chrome|Google Chrome|Браузеры|132','telegram|Telegram|Общение|62','7zip|7-Zip|Утилиты|1,9','qbittorrent|qBittorrent|Утилиты|50,6','vlc|VLC media player|Мультимедиа|44','visual-studio-code|VS Code|Разработка|104','discord|Discord|Общение|112','firefox|Mozilla Firefox|Браузеры|83','steam|Steam|Игры|2,3'].map((s,i)=>{let [k,n,c,w]=s.split('|');return `<article><div class="row"><img class="app-icon" src="../assets/icons/${k}.png"><div><h3>${n}</h3><div class="meta">${c}</div></div><button class="star ${[1,3].includes(i)?'on':''}">${icon('star',18)}</button></div><footer>${w} МБ<button class="install">${icon('arrow-down-to-line',16)}Установить</button></footer></article>`}).join('')
+</script>
+
+

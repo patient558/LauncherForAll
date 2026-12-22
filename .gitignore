@@ -1,0 +1,25 @@
+/build/
+/LauncherForAll/
+/LauncherForAll-Setup.exe
+/ui-failure.txt
+
+# Compiled output and local test artifacts
+*.exe
+*.dll
+*.pdb
+/tests/ui-results.txt
+/TestResults/
+/coverage/
+*.log
+*.tmp
+*.cache
+
+# IDE and local-only settings
+.vs/
+.idea/
+*.suo
+*.user
+*.userosscache
+.env
+.env.*
+!.env.example

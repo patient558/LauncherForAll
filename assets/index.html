@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: https://icons.duckduckgo.com https://cdn.jsdelivr.net https://community.chocolatey.org https://i.postimg.cc https://upload.wikimedia.org https://raw.githubusercontent.com https://i.imgur.com https://resources.jetbrains.com https://i.ibb.co https://vovsoft.com https://avatars.githubusercontent.com; style-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'none'; frame-src 'none'">
+<title>LauncherForAll</title><link rel="stylesheet" href="style.css">
+</head><body>
+<aside><div class="brand" title="LauncherForAll • LFA"><img src="logo.svg" alt="">LauncherForAll</div>
+<nav></nav><button class="nav" id="settings"></button><div class="pc"></div></aside>
+<main><header>
+<label class="search"><input type="search" maxlength="2048" placeholder="Название, ID или ссылка" aria-label="Поиск приложений"><kbd>Ctrl K</kbd></label>
+<button class="control" id="filters"></button>
+<button class="control square" id="theme" title="Сменить тему"></button>
+<div class="window-controls" role="group" aria-label="Управление окном">
+<button id="minimize" title="Свернуть" aria-label="Свернуть"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1 6.5h10"/></svg></button>
+<button id="maximize" title="Развернуть" aria-label="Развернуть"><svg viewBox="0 0 12 12" aria-hidden="true"><rect x="1.5" y="1.5" width="9" height="9" rx="1"/><path d="M3.5 3.5v-2h7v7h-2M1.5 3.5h7v7h-7z"/></svg></button>
+<button id="closeWindow" title="Закрыть" aria-label="Закрыть"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="m1 1 10 10M1 11 11 1"/></svg></button>
+</div></header>
+<section><div class="hero"><h1>Быстрый старт</h1><p>Базовый набор программ после установки Windows</p><button id="starter">Выбрать программы</button></div>
+<div id="actions"></div>
+<div class="toolbar"><h2>Все приложения</h2><label class="sort"><select id="sort" aria-label="Сортировка"><option value="">По популярности</option><option value="az">По названию</option><option value="small">Сначала лёгкие</option><option value="big">Сначала большие</option></select></label><div class="modes"></div></div>
+<div id="content"></div></section></main>
+<dialog></dialog><div id="toast" role="status" hidden></div>
+<script src="icon-map.js"></script><script src="popular.js"></script><script src="groups.js"></script><script src="search-index.js"></script><script src="ui.js"></script><script src="app.js"></script></body></html>
+

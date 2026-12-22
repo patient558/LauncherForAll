@@ -1,0 +1,464 @@
+[
+  {
+    "id": "Google.Chrome",
+    "key": "google-chrome",
+    "name": "Google Chrome",
+    "cat": "Браузеры",
+    "open": false,
+    "tags": "хром гугл интернет chromium",
+    "sources": [
+      "dl.google.com/dl/chrome/"
+    ],
+    "bytes": 177389568,
+    "version": "159.0.8154.113"
+  },
+  {
+    "id": "Telegram.TelegramDesktop",
+    "key": "telegram",
+    "name": "Telegram",
+    "cat": "Общение",
+    "open": true,
+    "tags": "телеграм телега чаты",
+    "sources": [
+      "github.com/telegramdesktop/tdesktop/",
+      "telegram.org/dl/desktop/"
+    ],
+    "bytes": 70535400,
+    "version": "7.5.3"
+  },
+  {
+    "id": "7zip.7zip",
+    "key": "7zip",
+    "name": "7-Zip",
+    "cat": "Утилиты",
+    "open": true,
+    "tags": "архиватор зип rar 7z",
+    "sources": [
+      "github.com/ip7z/7zip/",
+      "7-zip.org/a/",
+      "www.7-zip.org/a/"
+    ],
+    "bytes": 2003456,
+    "version": "26.06"
+  },
+  {
+    "id": "qBittorrent.qBittorrent",
+    "key": "qbittorrent",
+    "name": "qBittorrent",
+    "cat": "Утилиты",
+    "open": true,
+    "tags": "торрент magnet p2p битторрент",
+    "sources": [
+      "sourceforge.net/projects/qbittorrent/",
+      "downloads.sourceforge.net/project/qbittorrent/"
+    ],
+    "bytes": 50567475,
+    "version": "5.3.1"
+  },
+  {
+    "id": "VideoLAN.VLC",
+    "key": "vlc",
+    "name": "VLC media player",
+    "cat": "Мультимедиа",
+    "open": true,
+    "tags": "видео плеер проигрыватель музыка",
+    "sources": [
+      "download.videolan.org/pub/videolan/vlc/"
+    ],
+    "bytes": 63389696,
+    "version": "3.0.24"
+  },
+  {
+    "id": "Microsoft.VisualStudioCode",
+    "key": "visual-studio-code",
+    "name": "VS Code",
+    "cat": "Разработка",
+    "open": false,
+    "tags": "visual studio code редактор кода vscode студия",
+    "sources": [
+      "vscode.download.prss.microsoft.com/",
+      "az764295.vo.msecnd.net/",
+      "update.code.visualstudio.com/"
+    ],
+    "bytes": 261851472,
+    "version": "1.151.1"
+  },
+  {
+    "id": "Discord.Discord",
+    "key": "discord",
+    "name": "Discord",
+    "cat": "Общение",
+    "open": false,
+    "tags": "дискорд голос чаты",
+    "sources": [
+      "stable.dl2.discordapp.net/",
+      "dl.discordapp.net/",
+      "discord.com/api/"
+    ],
+    "bytes": 164678072,
+    "version": "1.0.9275"
+  },
+  {
+    "id": "Mozilla.Firefox",
+    "key": "firefox",
+    "name": "Mozilla Firefox",
+    "cat": "Браузеры",
+    "open": true,
+    "tags": "мозилла фаерфокс лиса файрфокс",
+    "sources": [
+      "download-installer.cdn.mozilla.net/pub/firefox/",
+      "ftp.mozilla.org/pub/firefox/",
+      "archive.mozilla.org/pub/firefox/"
+    ],
+    "bytes": 97467448,
+    "version": "162.0.1"
+  },
+  {
+    "id": "Valve.Steam",
+    "key": "steam",
+    "name": "Steam",
+    "cat": "Игры",
+    "open": false,
+    "tags": "стим valve",
+    "sources": [
+      "cdn.akamai.steamstatic.com/client/",
+      "cdn.cloudflare.steamstatic.com/client/"
+    ],
+    "bytes": 2380800,
+    "version": "2.10.91.91"
+  },
+  {
+    "id": "Spotify.Spotify",
+    "key": "spotify",
+    "name": "Spotify",
+    "cat": "Мультимедиа",
+    "open": false,
+    "tags": "спотифай музыка",
+    "sources": [
+      "download.scdn.co/"
+    ],
+    "bytes": 170912416,
+    "version": "1.3.14.3042.gfdd7fef95d9f"
+  },
+  {
+    "id": "OBSProject.OBSStudio",
+    "key": "obs",
+    "name": "OBS Studio",
+    "cat": "Мультимедиа",
+    "open": true,
+    "tags": "стрим экран захват запись видео",
+    "sources": [
+      "github.com/obsproject/obs-studio/",
+      "cdn-fastly.obsproject.com/"
+    ],
+    "bytes": 193809816,
+    "version": "33.0.3"
+  },
+  {
+    "id": "TheDocumentFoundation.LibreOffice",
+    "key": "libreoffice",
+    "name": "LibreOffice",
+    "cat": "Работа",
+    "open": true,
+    "tags": "офис таблицы документы writer calc",
+    "sources": [
+      "download.documentfoundation.org/libreoffice/"
+    ],
+    "bytes": 376311808,
+    "version": "26.8.3.1"
+  },
+  {
+    "id": "Obsidian.Obsidian",
+    "key": "obsidian",
+    "name": "Obsidian",
+    "cat": "Работа",
+    "open": false,
+    "tags": "заметки обсидиан markdown",
+    "sources": [
+      "github.com/obsidianmd/obsidian-releases/"
+    ],
+    "bytes": 339406872,
+    "version": "1.15.1"
+  },
+  {
+    "id": "Bitwarden.Bitwarden",
+    "key": "bitwarden",
+    "name": "Bitwarden",
+    "cat": "Безопасность",
+    "open": true,
+    "tags": "менеджер паролей",
+    "sources": [
+      "github.com/bitwarden/clients/"
+    ],
+    "bytes": 210551998,
+    "version": "2026.11.2"
+  },
+  {
+    "id": "Brave.Brave",
+    "key": "brave",
+    "name": "Brave",
+    "cat": "Браузеры",
+    "open": true,
+    "tags": "брейв",
+    "sources": [
+      "github.com/brave/brave-browser/"
+    ],
+    "bytes": 175704928,
+    "version": "159.1.101.67"
+  },
+  {
+    "id": "Git.Git",
+    "key": "git",
+    "name": "Git",
+    "cat": "Разработка",
+    "open": true,
+    "tags": "гит контроль версий",
+    "sources": [
+      "github.com/git-for-windows/git/"
+    ],
+    "bytes": 75244576,
+    "version": "2.56.1.2"
+  },
+  {
+    "id": "KeePassXCTeam.KeePassXC",
+    "key": "keepassxc",
+    "name": "KeePassXC",
+    "cat": "Безопасность",
+    "open": true,
+    "tags": "пароли менеджер паролей",
+    "sources": [
+      "github.com/keepassxreboot/keepassxc/"
+    ],
+    "bytes": 69419008,
+    "version": "2.8.0"
+  },
+  {
+    "id": "Notion.Notion",
+    "key": "notion",
+    "name": "Notion",
+    "cat": "Работа",
+    "open": false,
+    "tags": "ноушен заметки",
+    "sources": [
+      "desktop-release.notion-static.com/"
+    ],
+    "bytes": 118449184,
+    "version": "7.48.0"
+  },
+  {
+    "id": "OpenWhisperSystems.Signal",
+    "key": "signal",
+    "name": "Signal",
+    "cat": "Общение",
+    "open": true,
+    "tags": "сигнал чаты",
+    "sources": [
+      "updates.signal.org/desktop/"
+    ],
+    "bytes": 285457264,
+    "version": "8.39.3"
+  },
+  {
+    "id": "Mozilla.Thunderbird",
+    "key": "thunderbird",
+    "name": "Thunderbird",
+    "cat": "Работа",
+    "open": true,
+    "tags": "почта mozilla",
+    "sources": [
+      "download-installer.cdn.mozilla.net/pub/thunderbird/",
+      "archive.mozilla.org/pub/thunderbird/"
+    ],
+    "bytes": 90004424,
+    "version": "162.0"
+  },
+  {
+    "id": "BlenderFoundation.Blender",
+    "key": "blender",
+    "name": "Blender",
+    "cat": "Мультимедиа",
+    "open": true,
+    "tags": "3d дизайн блендер",
+    "sources": [
+      "download.blender.org/release/"
+    ],
+    "bytes": 383569920,
+    "version": "5.3.1"
+  },
+  {
+    "id": "HandBrake.HandBrake",
+    "key": "handbrake",
+    "name": "HandBrake",
+    "cat": "Мультимедиа",
+    "open": true,
+    "tags": "кодек видео конвертер",
+    "sources": [
+      "github.com/HandBrake/HandBrake/"
+    ],
+    "bytes": 25331264,
+    "version": "1.11.2"
+  },
+  {
+    "id": "GIMP.GIMP",
+    "key": "gimp",
+    "name": "GIMP",
+    "cat": "Мультимедиа",
+    "open": true,
+    "tags": "фото графика редактор изображений гимп",
+    "sources": [
+      "download.gimp.org/gimp/"
+    ],
+    "bytes": 190358080,
+    "version": "3.2.6"
+  },
+  {
+    "id": "Audacity.Audacity",
+    "key": "audacity",
+    "name": "Audacity",
+    "cat": "Мультимедиа",
+    "open": true,
+    "tags": "звук аудио редактор",
+    "sources": [
+      "github.com/audacity/audacity/"
+    ],
+    "bytes": 49823744,
+    "version": "4.0.2.263060742"
+  },
+  {
+    "id": "Zoom.Zoom",
+    "key": "zoom",
+    "name": "Zoom Workplace",
+    "cat": "Общение",
+    "open": false,
+    "tags": "конференции зум",
+    "sources": [
+      "zoom.us/client/"
+    ],
+    "bytes": 221017600,
+    "version": "7.2.51704"
+  },
+  {
+    "id": "Opera.Opera",
+    "key": "opera",
+    "name": "Opera",
+    "cat": "Браузеры",
+    "open": false,
+    "tags": "опера",
+    "sources": [
+      "get.geo.opera.com/pub/opera/"
+    ],
+    "bytes": 147459032,
+    "version": "142.0.6098.45"
+  },
+  {
+    "id": "Vivaldi.Vivaldi",
+    "key": "vivaldi",
+    "name": "Vivaldi",
+    "cat": "Браузеры",
+    "open": false,
+    "tags": "вивальди",
+    "sources": [
+      "downloads.vivaldi.com/stable/"
+    ],
+    "bytes": 160151464,
+    "version": "8.3.4191.59"
+  },
+  {
+    "id": "Python.Python.3.14",
+    "key": "python",
+    "name": "Python 3.14",
+    "cat": "Разработка",
+    "open": true,
+    "tags": "питон пайтон",
+    "sources": [
+      "www.python.org/ftp/python/"
+    ],
+    "bytes": 33396784,
+    "version": "3.14.11"
+  },
+  {
+    "id": "WinDirStat.WinDirStat",
+    "key": "windirstat",
+    "name": "WinDirStat",
+    "cat": "Утилиты",
+    "open": true,
+    "tags": "диск место файлы",
+    "sources": [
+      "github.com/windirstat/windirstat/"
+    ],
+    "bytes": 2486272,
+    "version": "2.9.3"
+  },
+  {
+    "id": "Dropbox.Dropbox",
+    "key": "dropbox",
+    "name": "Dropbox",
+    "cat": "Работа",
+    "open": false,
+    "tags": "дропбокс облако файлы",
+    "sources": [
+      "edge.dropboxstatic.com/"
+    ],
+    "bytes": 320446464,
+    "version": "281.4.5455"
+  },
+  {
+    "id": "XBMCFoundation.Kodi",
+    "key": "kodi",
+    "name": "Kodi",
+    "cat": "Мультимедиа",
+    "open": true,
+    "tags": "видео медиацентр коди",
+    "sources": [
+      "mirrors.kodi.tv/releases/"
+    ],
+    "bytes": 77567958,
+    "version": "21.3.0.0"
+  },
+  {
+    "id": "EpicGames.EpicGamesLauncher",
+    "key": "epic-games",
+    "name": "Epic Games Launcher",
+    "cat": "Игры",
+    "open": false,
+    "tags": "эпик геймс",
+    "sources": [
+      "epicgames-download1.akamaized.net/Builds/UnrealEngineLauncher/"
+    ],
+    "bytes": 264237056,
+    "version": "1.3.210.0"
+  },
+  {
+    "id": "Microsoft.Office",
+    "key": "office",
+    "name": "Microsoft Office",
+    "cat": "Работа",
+    "open": false,
+    "tags": "Microsoft 365 Apps for enterprise Office 365 Office365 Microsoft365 MS Office MSOffice O365 M365 Word Excel PowerPoint Power Point Outlook OneNote Access Office 2024 Office 2021 пакет программ офис офисный пакет майкрософт микрософт ворд эксель эксэл пауэрпоинт поверпоинт аутлук приложения для предприятий",
+    "sources": ["officecdn.microsoft.com/pr/wsus/setup.exe"]
+  },
+  {
+    "id": "Nvidia.NvidiaApp",
+    "key": "nvidia-app",
+    "name": "NVIDIA App",
+    "cat": "Утилиты",
+    "tags": "NVIDIA GeForce Experience nvapp nv app nvidiaapp nvidia drivers driver geforce rtx gpu видеокарта драйвер драйвера драйверы нвидиа нвидия нвидеа энвидиа нвидиа апп нвидиа ап приложение панель управления запись игр джифорс экспириенс",
+    "sources": ["us.download.nvidia.com/nvapp/client/"]
+  },
+  {
+    "id": "Nvidia.Broadcast",
+    "key": "nvidia-broadcast",
+    "name": "NVIDIA Broadcast",
+    "cat": "Утилиты",
+    "tags": "RTX Voice nvidia broadcast микрофон шумоподавление камера стрим нвидиа нвидия бродкаст броадкаст",
+    "sources": ["international.download.nvidia.com/Windows/broadcast/"]
+  },
+  {
+    "id": "AMD.Adrenalin",
+    "key": "amd-software",
+    "name": "AMD Software: Adrenalin Edition",
+    "cat": "Утилиты",
+    "tags": "AMD Radeon Software Adrenaline AMD drivers auto-detect graphics gpu драйверы драйвер видеокарта амд радеон адреналин",
+    "sources": ["drivers.amd.com/drivers/installer/"]
+  }
+]
