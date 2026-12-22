@@ -74,6 +74,21 @@ class Checks {
             System.Net.ServicePointManager.SecurityProtocol=System.Net.SecurityProtocolType.Tls12; var apps=Launcher.Catalog();
             var q=apps.Single(a=>a.id==Packages.Qbt);
             Check(apps.Length==36 && apps.All(a=>Packages.ValidId(a.id)&&a.sources.Length>0),"catalog");
+            if(args.Contains("unit")){
+                Check(!Packages.ValidId("--id")&&!Packages.ValidId("abcd.efg --override")&&!Packages.ValidId("x.y\n"),"ID validation");
+                Check(!Packages.Official(q,new Uri("https://sourceforge.net.example.org/projects/qbittorrent/")),"lookalike domain");
+                Check(!Packages.Official(q,new Uri("https://sourceforge.net/projects/other/")),"wrong project");
+                Check(!Packages.Official(q,new Uri("http://sourceforge.net/projects/qbittorrent/")),"insecure protocol");
+                Reject(()=>Packages.ValidateSource(new Package {id="Yandex.Browser",url="https://download.cdn.yandex.net/browser/test.exe"}),"missing checksum");
+                Reject(()=>Packages.ValidateSource(new Package {id="Oracle.JavaRuntimeEnvironment",url="https://example.org/setup.exe",external=true,manual=true}),"untrusted direct link");
+                Check(Packages.GitHubFile(new Uri("https://github.com/example/demo/releases/download/v1/test.exe")),"GitHub release route");
+                Check(!Packages.GitHubFile(new Uri("https://github.com/redirect?url=https://example.org/setup.exe")),"GitHub redirect");
+                Check(Launcher.Sanitize(new Preferences{favorites=new[]{q.id,q.id}}).favorites.Length==1,"dedup");
+                var found=Packages.ReadInstalled(@"{""Sources"":[{""Packages"":[{""PackageIdentifier"":""Mozilla.Firefox.ru"",""Version"":""162""}]}]}");
+                Check(found["Mozilla.Firefox"]=="162" && found.Count==2,"installed package parsing");
+                Console.WriteLine("PASS deterministic catalog, source, and preference checks");
+                return 0;
+            }
             if(args.Contains("vendors"))return CheckVendors(apps);
             if(args.Contains("office"))return CheckOfficeAndBrowser();
             Check(!Packages.ValidId("--id")&&!Packages.ValidId("abcd.efg --override")&&!Packages.ValidId("x.y\n"),"ID");

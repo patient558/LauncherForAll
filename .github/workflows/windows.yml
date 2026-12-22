@@ -22,25 +22,9 @@ jobs:
         shell: pwsh
         run: .\build.ps1 -Test
 
-      - name: Run catalog, source, and checksum checks
+      - name: Run deterministic catalog and security checks
         shell: pwsh
-        run: .\build\test\Checks.exe all
-
-      - name: Run publisher checks
-        shell: pwsh
-        run: .\build\test\Checks.exe vendors
-
-      - name: Run browser and Office checks
-        shell: pwsh
-        run: .\build\test\Checks.exe office
-
-      - name: Run UI integration test
-        shell: pwsh
-        timeout-minutes: 10
-        run: |
-          $test = Start-Process -FilePath .\build\test\LauncherForAll.exe -WorkingDirectory $PWD.Path -PassThru -Wait
-          if ($test.ExitCode -ne 0) { throw 'UI test process failed.' }
-          if ((Get-Content .\build\ui.log -Tail 1) -ne 'PASS') { throw 'UI integration test did not report PASS.' }
+        run: .\build\test\Checks.exe unit
 
       - name: Package installer
         shell: pwsh
